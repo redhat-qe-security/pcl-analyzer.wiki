@@ -1,5 +1,19 @@
 # Meeting Minutes
 
+### 2016-06-09
+* what's new:
+  * big rewrite, implementing abstract classes
+* **AI remaining from past:**
+  * other abstractions:
+    * PasswordObtain - ... -> PassData
+* **AI:**
+  * Rule -> transform: take only password data
+    * different leet tables => different classes
+  * Library (class): incorporate delimiter into it, don't specify as argument
+  * remember transformations in PassData (PassData -> Rule -> PassData)
+
+
+
 ### 2016-05-26
 * whats new:
   * exam period, not much work for ~2 weeks
