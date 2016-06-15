@@ -1,5 +1,11 @@
 # Meeting Minutes
 
+### 2016-06-15
+* **AI:**
+  * remove .pyc files
+  * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng
+  * get rid of .sh, create such things in test(s)/ dir
+
 ### 2016-06-09
 * what's new:
   * big rewrite, implementing abstract classes
