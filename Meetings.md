@@ -10,6 +10,9 @@
   * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng
   * get rid of .sh, create such things in test(s)/ dir
   * have a look PEP-8 (coding standard), ideally apply
+  * create simple "analytical" test
+    * run on some chosen data and check results are as expected
+  * have a look at Travis CI
 * **AI [sz]:**
   * investigate abstractmethod issue with loadToDict() method (rules.py)
 
