@@ -6,7 +6,7 @@
   * dynamic computing of entropy added during transformation
   * composing transformation rules (multi-argument transfrom()? NO)
 * **AI:**
-  * remove .pyc files
+  * remove .pyc files (.gitignore)
   * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng
   * get rid of .sh, create such things in test(s)/ dir
   * have a look PEP-8 (coding standard), ideally apply
