@@ -1,10 +1,18 @@
 # Meeting Minutes
 
 ### 2016-06-15
+* discussion
+  * reading various types of inputs, how to set entropy
+  * dynamic computing of entropy added during transformation
+  * composing transformation rules (multi-argument transfrom()? NO)
 * **AI:**
   * remove .pyc files
   * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng
   * get rid of .sh, create such things in test(s)/ dir
+  * have a look PEP-8 (coding standard), ideally apply
+* **AI [sz]:**
+  * investigate abstractmethod issue with loadToDict() method (rules.py)
+
 
 ### 2016-06-09
 * what's new:
