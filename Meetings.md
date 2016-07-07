@@ -1,5 +1,23 @@
 # Meeting Minutes
 
+### 2016-07-07
+* what's new
+  * simple unit test
+  * transformation history (now using function instead of decorator)
+  * repo reorg
+  * Password structure now contains starting and current entropy (history can be deduced from transformation history)
+* discussion
+  * use smaller commits
+  * FUTURE IDEA: some transformations are complementary (lower/upper case), deal with it
+* **AI remaining from past:**
+  * create simple "analytical" test
+    * run on some chosen data and check results are as expected
+    * concentrate on "verifying" the design of whole password checking
+* **AI:**
+  * rewrite according to PEP-8
+  * save entropy difference instead of absolute value in transformation history
+
+
 ### 2016-06-15
 * discussion
   * reading various types of inputs, how to set entropy
@@ -7,7 +25,7 @@
   * composing transformation rules (multi-argument transfrom()? NO)
 * **AI:**
   * remove .pyc files (.gitignore)
-  * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng
+  * rationalize repository structure (get inspired by some advanced Python project, e.g. tlslite-ng)
   * get rid of .sh, create such things in test(s)/ dir
   * have a look PEP-8 (coding standard), ideally apply
   * create simple "analytical" test
