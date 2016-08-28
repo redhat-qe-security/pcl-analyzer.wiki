@@ -1,5 +1,22 @@
 # Meeting Minutes
 
+### next
+* what's new
+  * analytic test
+  * transformation history (now using function instead of decorator)
+* discussion
+  * ...
+* **AI remaining from past:**
+  * rewrite according to PEP-8
+* **AI:**
+  * class Password: rework storing transformations (definitely not in strings)
+  * rules.py: get rid of code repetition
+  * in general: most of the scripts should be usable as a library, which means no printing of warnings/errors and indicating problems in better way (deal with it, use return codes or exceptions)
+  * analytic test: English summary
+  * analytic test: output should be more self-explanatory and less log-like (e.g. divide into sections according to real password strength and strength evaluated by particular library)
+  * analytic test: reduce number of files (1 input, 1 script, 1 output, 1 summary should be basically enough)
+  * ...
+
 ### 2016-07-07
 * what's new
   * simple unit test
