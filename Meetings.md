@@ -9,7 +9,6 @@
 * **AI remaining from past:**
   * rewrite according to PEP-8
 * **AI:**
-  * class Password: rework storing transformations (definitely not in strings)
   * rules.py: get rid of code repetition
   * in general: most of the scripts should be usable as a library, which means no printing of warnings/errors and indicating problems in better way (deal with it, use return codes or exceptions)
   * analytic test: English summary
