@@ -15,6 +15,7 @@
   * analytic test: English summary
   * analytic test: output should be more self-explanatory and less log-like (e.g. divide into sections according to real password strength and strength evaluated by particular library)
   * analytic test: reduce number of files (1 input, 1 script, 1 output, 1 summary should be basically enough)
+  * create some kind of documentation that show some simple use-cases, e.g. "run XY.py to get a basic analysis of password checking libraries on your system, implement Python class <somehow> to test a your own password checking library" 
   * ...
 
 ### 2016-07-07
