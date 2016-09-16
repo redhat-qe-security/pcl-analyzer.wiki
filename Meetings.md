@@ -2,6 +2,12 @@
 
 ### next
 * what's new
+* discussion
+* **AI remaining from past:**
+* **AI:**
+
+### 2016-09-15
+* what's new
   * analytic test
   * transformation history (now using function instead of decorator)
 * discussion
