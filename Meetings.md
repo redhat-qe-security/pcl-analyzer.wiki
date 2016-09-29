@@ -6,6 +6,22 @@
 * **AI remaining from past:**
 * **AI:**
 
+
+### 2016-09-29
+* what's new
+  * progress with rules refactoring
+  * analyzer.py
+    * tagged passwords
+    * checking libraries against fixed entropy (11b)
+* discussion
+* **AI remaining from past:**
+  * analytic test: output should be more self-explanatory and less log-like (e.g. divide into sections according to real password strength and strength evaluated by particular library)
+  * analytic test: reduce number of files (1 input, 1 script, 1 output, 1 summary should be basically enough)
+  * rewrite according to PEP-8
+* **AI:**
+  * improve rules hierarchy to further reduce code repetition (and introduce "rule classes")
+  * improve API for new password checking libraries (not to require to work with internals)
+
 ### 2016-09-15
 * what's new
   * analytic test
