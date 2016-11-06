@@ -6,6 +6,19 @@
 * **AI remaining from past:**
 * **AI:**
 
+### 2016-11-01
+* what's new
+  * rewrote according to PEP-8
+  * compatibility with python3
+  * analytic test: number of files reduced
+  * analytic test: not log-like output, now divided to 5 sections
+  * rules generalized
+* discussion
+  * static entropy change in rules
+  * rating in analytic test
+* **AI:**
+  * add rules, remove entopyChange method
+  * remove rating in analytic tests, store to every analytic section password, password checking libraries
 
 ### 2016-09-29
 * what's new
