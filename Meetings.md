@@ -17,7 +17,7 @@
   * static entropy change in rules
   * rating in analytic test
 * **AI:**
-  * add rules, remove entopyChange method
+  * add more rules, remove entopyChange method
   * remove rating in analytic tests, store to every analytic section password, password checking libraries
 
 ### 2016-09-29
