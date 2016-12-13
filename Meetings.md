@@ -9,9 +9,9 @@
 * what's new
 * discussion
 * **AI remaining from past:**
-  * pep8 - still reporting some fails (`find -name \*.py -exec pep8 {} \;`)
+  * pep8 - still reporting some fails - `find -name \*.py -exec pep8 {} \;`
 * **AI:**
-  * fix traceback without pwqcheck
+  * fix traceback without pwqcheck (generally without any of the libraries
   * scripts/rules.py: remove ruleEntropyValue, integrate this info to respective classes
   * `s/analisis/analysis/`
   * get rid of `entropyCondition`?
