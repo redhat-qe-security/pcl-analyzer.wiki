@@ -21,6 +21,7 @@
   * return entropy change dynamically
   * `s/analisis/analysis/`
   * still some magic values in `scripts/analyzer.py`
+  * reconsider `getOriginallyPassowrds` & co. methods
 
 ### 2016-11-01
 * what's new
