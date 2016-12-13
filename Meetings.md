@@ -9,6 +9,7 @@
 * what's new
   * reworked analysis.py
 * discussion
+  * finding lowest entropy password that particular library accepts - possible future analysis topic
 * **AI remaining from past:**
   * pep8 - still reporting some fails - `find -name \*.py -exec pep8 {} \;`
 * **AI:**
