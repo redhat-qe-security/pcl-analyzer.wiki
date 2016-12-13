@@ -1,10 +1,21 @@
 # Meeting Minutes
-
 ### next
 * what's new
 * discussion
 * **AI remaining from past:**
 * **AI:**
+
+### 2016-12-13
+* what's new
+* discussion
+* **AI remaining from past:**
+  * pep8 - still reporting some fails (`find -name \*.py -exec pep8 {} \;`)
+* **AI:**
+  * fix traceback without pwqcheck
+  * scripts/rules.py: remove ruleEntropyValue, integrate this info to respective classes
+  * `s/analisis/analysis/`
+  * get rid of `entropyCondition`?
+  * still some magic values in `scripts/analyzer.py`
 
 ### 2016-11-01
 * what's new
