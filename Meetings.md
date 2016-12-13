@@ -7,10 +7,15 @@
 
 ### 2016-12-13
 * what's new
+  * reworked analysis.py
 * discussion
 * **AI remaining from past:**
   * pep8 - still reporting some fails - `find -name \*.py -exec pep8 {} \;`
 * **AI:**
+  * analysis: add changed passwords to output + most common reason(s) for rejection
+  * better describe groups of output
+  * output analysis per password to JSON or similar format
+  * describe what transformations were used in exampleAnalysis output
   * fix traceback without pwqcheck (generally without any of the libraries
   * scripts/rules.py: remove ruleEntropyValue, integrate this info to respective classes
   * `s/analisis/analysis/`
