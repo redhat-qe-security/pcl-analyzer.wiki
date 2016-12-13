@@ -18,8 +18,8 @@
   * describe what transformations were used in exampleAnalysis output
   * fix traceback without pwqcheck (generally without any of the libraries
   * scripts/rules.py: remove ruleEntropyValue, integrate this info to respective classes
+  * return entropy change dynamically
   * `s/analisis/analysis/`
-  * get rid of `entropyCondition`?
   * still some magic values in `scripts/analyzer.py`
 
 ### 2016-11-01
