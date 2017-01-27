@@ -13,19 +13,15 @@
 * discussion
 * **AI remaining from past:**
   * pep8 - still reporting some fails - `find -name \*.py -exec pep8 {} \;`
-  * analysis: add changed passwords to output + most common reason(s) for rejection
-  * better describe groups of output
-  * output analysis per password to JSON or similar format
-  * describe what transformations were used in exampleAnalysis output
-  * fix traceback without pwqcheck (generally without any of the libraries)
-  * scripts/rules.py: remove ruleEntropyValue, integrate this info to respective classes
-  * return entropy change dynamically
+  * ? analysis: add changed passwords to output + most common reason(s) for rejection
+  * ? better describe groups of output
+  * ? describe what transformations were used in exampleAnalysis output
   * still some magic values in `scripts/analyzer.py`
   * reconsider `getOriginallyPassowrds` & co. methods
 * **AI:**
   * exampleAnalysis.py - just prints warnings about missing libraries and some transformation info into output file
   * "Orignally passwords:" in analysis output
-  * get rid of `analysisFunctions` list
+  * get rid of `analysisFunctions` list, redo printData
 
 ### 2016-12-13
 * what's new
