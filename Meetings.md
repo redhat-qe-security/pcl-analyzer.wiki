@@ -13,16 +13,14 @@
     * got rid of table with entropy changes, returning change directly from uniqueTransform
 * discussion
 * **AI remaining from past:**
-  * ? analysis: add changed passwords to output + most common reason(s) for rejection
-  * ? better describe groups of output
-  * ? describe what transformations were used in exampleAnalysis output
-  * still some magic values in `scripts/analyzer.py`
   * reconsider `getOriginallyPassowrds` & co. methods
 * **AI:**
   * exampleAnalysis.py - just prints warnings about missing libraries and some transformation info into output file
   * "Orignally passwords:" in analysis output
   * get rid of `analysisFunctions` list, redo printData
   * report proble Python 2 if run under Python 2
+  * `self.get_HighEntropyPassLib_1_output` - get rid of such names (`_1_`)
+  * think about separating `mainAnalysis into two parts (analysis, printing)
 
 ```
 $ find -name \*.py -exec pep8 {} \;
