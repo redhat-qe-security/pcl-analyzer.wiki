@@ -5,6 +5,15 @@
 * **AI remaining from past:**
 * **AI:**
 
+### 2017-01-27
+* what's new
+  * storing/loading to/from JSON
+  * improved structure and data flow
+    * got rid of table with entropy changes, returning change directly from uniqueTransform
+* discussion
+* **AI remaining from past:**
+* **AI:**
+
 ### 2016-12-13
 * what's new
   * reworked analysis.py
