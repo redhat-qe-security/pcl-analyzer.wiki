@@ -8,11 +8,11 @@
 ### 2017-01-27
 * what's new
   * storing/loading to/from JSON
+    * could be used as intermediate results
   * improved structure and data flow
     * got rid of table with entropy changes, returning change directly from uniqueTransform
 * discussion
 * **AI remaining from past:**
-  * pep8 - still reporting some fails - `find -name \*.py -exec pep8 {} \;`
   * ? analysis: add changed passwords to output + most common reason(s) for rejection
   * ? better describe groups of output
   * ? describe what transformations were used in exampleAnalysis output
@@ -22,6 +22,23 @@
   * exampleAnalysis.py - just prints warnings about missing libraries and some transformation info into output file
   * "Orignally passwords:" in analysis output
   * get rid of `analysisFunctions` list, redo printData
+  * report proble Python 2 if run under Python 2
+
+```
+$ find -name \*.py -exec pep8 {} \;
+./scripts/rules.py:83:16: E121 continuation line indentation is not a multiple of four
+./scripts/rules.py:87:16: E121 continuation line indentation is not a multiple of four
+./scripts/rules.py:96:17: E126 continuation line over-indented for hanging indent
+./scripts/rules.py:142:17: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:452:25: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:453:25: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:454:25: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:455:25: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:507:21: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:508:21: E126 continuation line over-indented for hanging indent
+./scripts/analyzer.py:509:21: E126 continuation line over-indented for hanging indent
+./exampleAnalysis.py:8:80: E501 line too long (140 > 79 characters
+```
 
 ### 2016-12-13
 * what's new
