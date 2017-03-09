@@ -5,6 +5,28 @@
 * **AI remaining from past:**
 * **AI:**
 
+### 2017-03-09
+* what's new
+  * analyzed design
+* discussion
+  * high level design
+* **AI remaining from past:**
+  * handle python 2.6 correctly ;)
+  * simulate tuples in JSON by dicts, not lists
+  * reconsider using self.analysisFunctionNames array (not necessary)
+  * analysis output - use table instead of long sentence with zillion passwords
+  * Load* -> Loader* in class names
+  * loadData() method - rename to say it is converting/exporting, not really loading
+* **AI:**
+  * separate information in three data types
+    * initial password list - [(password, entropy)]
+    * transformations
+    * transformed password list [( (original_pass, original_entropy), (transformed_pass, transformed_entropy), transformations)]
+      * common data type for tuple (password, entropy) should be a good idea
+    * PCL output as a dictionary { string -> { library -> output }}
+      * output could be something parsed by us (root reason for rejecting, not specific library output)
+  * Analysis would be something that user of our library constructs/uses
+
 ### 2017-02-15
 * what's new
   * refactoring of analysis script
