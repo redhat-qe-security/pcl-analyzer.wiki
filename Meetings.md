@@ -11,12 +11,7 @@
 * discussion
   * high level design
 * **AI remaining from past:**
-  * handle python 2.6 correctly ;)
-  * simulate tuples in JSON by dicts, not lists
-  * reconsider using self.analysisFunctionNames array (not necessary)
   * analysis output - use table instead of long sentence with zillion passwords
-  * Load* -> Loader* in class names
-  * loadData() method - rename to say it is converting/exporting, not really loading
 * **AI:**
   * separate information in three data types
     * initial password list - [(password, entropy)]
