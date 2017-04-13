@@ -5,6 +5,16 @@
 * **AI remaining from past:**
 * **AI:**
 
+### 2017-04-13
+* what's new
+* discussion
+  * new structure and use cases
+* **AI:**
+  * prepare presentation/documentation
+    * state typical use cases - what problem are we trying to solve
+    * skeleton of problem solution (implementation of every step not yet necessary)
+    * overview of internal structures used so far
+
 ### 2017-03-09
 * what's new
   * analyzed design
