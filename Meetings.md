@@ -1,11 +1,12 @@
-https://hackmd.io/p/HkC6d1ICg#/0/6
-
 # Meeting Minutes
-### next
-* what's new
-* discussion
-* **AI remaining from past:**
+
+### 2017-04-21
+* these are last meeting minutes here, we will track progress in projects, pull requests and in internal Trac
+* [presentation of current status](https://hackmd.io/p/HkC6d1ICg#/0/6)
+* discussion, brainstorming
 * **AI:**
+  * create analyses specifications as projects
+  * add code quality tools ([inspiration](https://github.com/tomato42/tlsfuzzer))
 
 ### 2017-04-13
 * what's new
