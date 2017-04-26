@@ -1,4 +1,4 @@
-#### **Differences of password checking libraries.**
+#### **Differences of password checking libraries (PCL).**
 * Example: 2 of 3 PCL accept input password, but the third one reject this password.
 * Useful information:
    * Get transformations that were applied at the password -> Transformations that mess up PCL
